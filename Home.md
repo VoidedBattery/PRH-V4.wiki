@@ -20,3 +20,6 @@ Have you loaded multiple scripts that do the same thing? Do you need to make a q
 Can't spell? Can't memorize the number 100546b? Here's how you change the right files to sound more original.
 ### Imagination
 Does something feel empty? Try adding special effects in this guide.
+# FAQ / Qs you may have
+### These songs are unoriginal
+I know
