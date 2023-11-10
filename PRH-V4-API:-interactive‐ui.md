@@ -1,4 +1,29 @@
+Path: `MOD/scripts/interactive‐ui.lua`
 # Additional JSON
+The script runs if it finds `ui.json` in the song's data folder. (e.g. `MOD/data/vestigia/ui.json`)
+### Main Bracket
+The JSON file returns a `{} (array)` of _Pages_ that **must** include `"main": {...}`  
+The script will load the `main` page first. (If you want it to load something else, use `toLoad()` to send it elsewhere.)  
+Inside the initial `{}`, it would look like `"main": {...}, "editor": {...}, etc...`  
+ All items of the main bracket must be a _Page_ involving `{}`s.
+### Pages
+Each page has three types of elements: `keys`, `buttons`, and `cosmetics` in the form of `[] (lists)`.  
+An element type goes `[{...}, {...}, {...}]` with each `{...}` as its own element.
+### Keys
+`keys` help trigger an event when pressing a specific key.   
+They can help with codes, shortcuts, etc...  
+**Variables:**
+* `name` (String): The sprite tag of the object. The script will add the page name in front of it. (e.g. element "digi" in page "server" = `server-digi`)
+* `image` (String): The image you're loading it from. It would be from the `images` directory, similarly to `makeLuaSprite()`.
+* `position` []: A list with two items; the x and y placements of the sprite. (e.g. A sprite at position (23, 40) = `position: [23, 40]`)
+* `selection` []: A list with four items. See the diagram below to see how it works.
+![A diagram of how the "selection box" works. (Two coordinates, (a,b) and (c,d) are the top-left and bottom-right coordinates of the selection box respectively. The list is [a, b, c-a, d-b].)](https://drive.google.com/file/d/1UpUfFqsS3xXhlAiOvtHAT98Axw5AtR_Y/view?usp=drive_link)
+### Buttons
+`buttons` are clickable objects.  
+They are more user friendly to mouses, helping if you can't use WASD to navigate around.
+### Cosmetics
+`cosmetics` are display objects to help in decoration.  
+They're like buttons, but without a "hitbox" to click on.
 # Broadcasts
 ## Page Changes
 ### uiGoto(toLoad:String)
