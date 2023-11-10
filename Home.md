@@ -2,7 +2,7 @@ Welcome to the PRH-V4 wiki! Learn how to create your own songs and/or to follow 
 # API
 Get to the main page [here.](https://github.com/VoidedBattery/PRH-V4/wiki/PRH-V4-API)
 ## Global scripts
-Scripts that run on every song.
+Scripts that run on every song. Get the list of global scripts, and how they work, [here.](https://github.com/VoidedBattery/PRH-V4/wiki/PRH-V4-API#global-scripts)
 ## Script modules
 Scripts that are loaded on specific songs. Learn how to make them here.
 # Editors
