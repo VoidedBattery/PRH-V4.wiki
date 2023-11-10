@@ -2,10 +2,10 @@
 # Broadcasts
 ## Page Changes
 ### uiGoto(toLoad:String)
-Goes to a specific page in the _additional JSON_. By default it goes to `main`.
+Triggers before it goes to a specific page in the _additional JSON_. By default, it goes to `main` upon startup.
 * `toLoad`: The destination page the script is going to.
 ### uiGotoPost(toLoad:String)
-Triggers the same as the above _after_ going to the destination page.
+Triggers similarly to the above, only _after_ going to the destination page.
 * `toLoad`: The destination page the script has gone to.
 ## Events
 ### uiEvent(event:String)
