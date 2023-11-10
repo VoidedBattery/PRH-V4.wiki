@@ -1,6 +1,6 @@
 Welcome to the PRH-V4 wiki! Learn how to create your own songs and/or to follow my hairdry example.
 # API
-Get to the main page here.
+Get to the main page [here.](https://github.com/VoidedBattery/PRH-V4/wiki/PRH-V4-API)
 ## Global scripts
 Scripts that run on every song.
 ## Script modules
