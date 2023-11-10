@@ -17,7 +17,22 @@ They can help with codes, shortcuts, etc...
 * `image` (String): The image you're loading it from. It would be from the `images` directory, similarly to `makeLuaSprite()`.
 * `position` []: A list with two items; the x and y placements of the sprite. (e.g. A sprite at position (23, 40) = `position: [23, 40]`)
 * `selection` []: A list with four items. See the diagram below to see how it works.
-![A diagram of how the "selection box" works. (Two coordinates, (a,b) and (c,d) are the top-left and bottom-right coordinates of the selection box respectively. The list is [a, b, c-a, d-b].)](https://drive.google.com/file/d/1UpUfFqsS3xXhlAiOvtHAT98Axw5AtR_Y/view?usp=drive_link)
+* `selectedEvent` and `deselectedEvent` are both strings indicating the event to fire when you hover on and off of the clickable element.
+* `leftEvent`, `middleEvent`, and `rightEvent` fire their own events depending on what mouse key you use to click on the element.
+* EXAMPLE:  `
+	{
+		"name": ...,
+		"image": ...,
+		"position": [...],
+		"selection": [...],
+		"selectedEvent": ...,
+		"deselectedEvent": ...,
+		"leftEvent": ...,
+		"middleEvent": ...,
+		"rightEvent": ...
+	}
+`
+![A diagram of how the "selection box" works. (Two coordinates, (a,b) and (c,d) are the top-left and bottom-right coordinates of the selection box respectively. The list is [a, b, c-a, d-b].)](https://ci3.googleusercontent.com/mail-img-att/AM67uIP3PUcmOssv5_vsoojhgk8ZUwU5_AWmIZmHvJFhIbMdZFav458ViotDUTVK1-2JOEqnpRwoEupOc-pGc4Q4ryDbC10MJ2wnx2utkjel_sDD4NQlT59L26cE0WeEbBYn3exxfQpBGTm1IgOnFb7etOrkd8l_dmllzqP6E9ofaElu73ZKlAVpQn5oe6wRMeYERntmPfG_DZ2q74jtXYsJiDD72VY721azdBr0ynbxYAFMU2X2lo3_koK8f_Nw5UZl6rzyOOMxW2d9ayMT8wTlmtbzRO9Q5GaLOIjkpqoZIxcQhATESax3PgociRpkS9wqlQEGY7hL22j2hlsWdsJ9QB3jaOQSHMiK7D9tTQ8d9r8AUxV-Bv2w_xZUQVCkF4f1bsYkKdZLoQUKgkMbpPUApv4jtVt70TrQO4U_pZmmT0BbE7OY4ncUXe8pLZfIE2PSVMyAd_ikNdJXrl6V2TPnSNiNmGstRKt8SJtD-ZKXEZ5izODYfxeUvLS7mnNtKiItG_OoQAG7xmrVr0sTgRHZ2Xu49FYZ8zmMOhQkuTxSKyFtqqXZaaiMrBB9j2VJQgn4ZzNM_aCog0IPbNAFkJjG20WM3qSqFX_X9XE7QRskH0ADUEfV_a-xMNC2e6iZM02Kja6HeDimHZwt8-EmA7exrCeqJnMmeFmEj1kEVubH2i70KCsYN17L_A_tI2xgqi_Ojgwo6akiizaStg962VV8KJWSapP5n05SVe1sqT85QK3DD5Cre-tTSysI-jcggpn-TXs80r5cgUNjurhRtJeMLGXezM_tN8qi5w-5oi3WDLbQd4JVGiGB0l1ch9mzNxPbFFS_VMaw8Buzr7Q0aYhBKA5NF6PYE0FPgFJ4GEo8o4b19n02G_ckbhc5TMkkzTJmrwDwky9-njSfBcR3_JdqJnDdR7lk91H34g9662ZLRkG1-zPHLJMYCX7hXEgN1zaJSQB9IO7bfhn-ckCtFs8l1VXAH1ZJH6y0QUHG7ewvK1ytT5rc8hO1Bav_KxblDaKlq3IcgHMzxv7QaFH_dEKkP4wDwqC1n9u2Pe9fzoD7P5aC7Z3NqtU_BCmV6GGZEXT3thmmmpVDJkgl0DPNFYqUcX1xj3dScdW3Z9u5a6Hy9Ig6LCpt19JfSRuRH7s5hZBW0xxKdp8lxTpCHuwVhPic4oT8ns70261KEWL21pO1RmORKCAMJDkbnJu2AC_QPnRE33Ntx3whnoFcnbnhoD51bNZThFbNsjisCK4=s0-l75-ft)
 ### Buttons
 `buttons` are clickable objects.  
 They are more user friendly to mouses, helping if you can't use WASD to navigate around.
