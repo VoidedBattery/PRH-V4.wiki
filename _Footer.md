@@ -1,0 +1,1 @@
+Click [here](https://github.com/VoidedBattery/PRH-V4/wiki) for the main page.
