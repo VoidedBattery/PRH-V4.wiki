@@ -1,23 +1,23 @@
 # Camera Script (cam-zoom)
 `+e` indicates a logarithmic variable (causes the zoom to be e ^ x).
 ## Booleans
-* `ramCamLerp`
-* `ramHudLerp`
-* `isMulti`
-* `singleTarget`
+* `ramCamLerp`: Turn this off if you're activating a camera tween.
+* `ramHudLerp`: Turn this off if you're activating an HUD tween.
+* `isMulti`: If the script uses "cam-set-multi" events naturally. Turn this off to make it use "cam-add-multi" events naturally.
+* `singleTarget`: If the script uses the "classic" camera movement rather than a ["stacked" movement.](https://www.desmos.com/calculator/6mndftxhtm)
 * `bfCamMove`: Remember when the camera jiggles with the notes? Activate them here.
 * `dadCamMove`: Same as above.
 ## Numbers
-* `camBop`
-* `hudBop`
-* `bopspeed`
-* `bopoffset`
-* `bfZ`
-* `gfZ`
-* `dadZ`
+* `camBop`: How much more times the camera zooms in on a natural bop. (Default is 1.03x)
+* `hudBop`: Same thing with the HUD. (Default is 1.07x)
+* `bopspeed`: How many beats have to pass for a "natural" bop. (Default is 4)
+* `bopoffset`: How much longer it has to wait, in beats, to do a "natural" bop. Positive # = later bop time. (Default is 0)
+* `bfZ`: How much the camera zooms in for BF's turn. (Default for all 3 is usually set to `defaultCamZoom`)
+* `gfZ`: Same thing with GF.
+* `dadZ`: Same thing with the opponent.
 * `bfMoveness`: How much the camera changes away from the "origin" in pixels.
 * `dadMoveness`: Same as above, but is different if the camera varies in size.
-* `hudTarget`
+* `hudTarget`: Like `bfZ`, `gfZ`, and `dadZ`, but with the HUD.
 ## Point values (has `.x` + `.y`)
 `+HC` indicates that the point's...
 - `.x` value is its 'camera value'
@@ -25,5 +25,5 @@
 * `zoomtime` `+HC`: The 'half life' of the zooming in seconds.
 * `fakeTarget`: Behaves like `camFollow` if `singleTarget` is true. Otherwise, `fakeTarget` behaves like `fakeScroll` to [stack exponential easing](https://www.desmos.com/calculator/6mndftxhtm).
 * `fakeScroll`: Replacement for `camGame.scroll`. It follows `fakeTarget` instead of `camFollow`, but it doesn't really matter if `singleTarget` is true.
-* `ramCam` `+e` `+HC`
-* `ramHud` `+e` `+HC`
+* `ramCam` `+e`: Current exponent used on the camera. The X value is an "imitator base" for `cam-multi` events. They actually use the Y value.
+* `ramHud` `+e`: Same thing with the HUD. The X and Y values are treated the same, but only Y will bop off of X's values.
