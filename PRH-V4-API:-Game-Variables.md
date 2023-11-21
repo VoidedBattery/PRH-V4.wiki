@@ -1,4 +1,4 @@
-# Camera Script (cam-zoom)
+# Camera Script (camera-plus)
 `+e` indicates a logarithmic variable (causes the zoom to be e ^ x).
 ## Booleans
 * `ramCamLerp`: Turn this off if you're activating a camera tween.
