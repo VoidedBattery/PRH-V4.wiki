@@ -14,4 +14,5 @@ When you install a recon docker on your script, it should have `function recon(i
 * `custom-sings` Disables playing animations for certain notes. (+JSON)
 * [`interactive-ui`](https://github.com/VoidedBattery/PRH-V4/wiki/PRH-V4-API:-Interactive-UI) Custom UI on songs (+JSON)
 * `json-reader` Reads a JSON file.
+* [`ratings`](https://github.com/VoidedBattery/PRH-V4/wiki/PRH-V4-API:-Ratings) Custom ratings system
 * See the variables [here.](https://github.com/VoidedBattery/PRH-V4/wiki/PRH-V4-API:-Game-Variables)
