@@ -19,10 +19,15 @@ They can help with codes, shortcuts, etc...
 `buttons` are clickable objects.  
 They are more user friendly to mouses, helping if you can't use WASD to navigate around.
 **Variables:**
-* `name` (String): The sprite tag of the object. The script will add the page name in front of it. (e.g. element "digi" in page "server" = `server-digi`)
-* `image` (String): The image you're loading it from. It would be from the `images` directory, similarly to `makeLuaSprite()`.
+* `name` (String): The sprite tag of the object. 
+  * The script will add the page name in front of it. (e.g. element "digi" in page "server" = `server-digi`)
+* `image` (String): The image you're loading it from. 
+  * It would be from the `images` directory, similarly to `makeLuaSprite()`.
 * `position` []: A list with two items; the x and y placements of the sprite. (e.g. A sprite at position (23, 40) = `position: [23, 40]`)
 * `selection` []: A list with four items. See the diagram below to see how it works.
+  * If you wanted to modify it with a script, its first two coordinates are stored in point values.
+  * They have the same tag as the sprite, but with `-bound1` and `-bound2` as suffixes for the first 2 and last 2 arguments respectively.
+  * For example, if you wanted to "move" the selection box of `server-digi`, the point you need to move is `server-digi-bound1`.
 * `selectedEvent` and `deselectedEvent` are both strings indicating the event to fire when you hover on and off of the clickable element.
 * `leftEvent`, `middleEvent`, and `rightEvent` fire their own events depending on what mouse key you use to click on the element.
 * EXAMPLE:  
