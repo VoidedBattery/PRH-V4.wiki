@@ -55,7 +55,8 @@ playerData is an array of 1-4 tables that look like this:
         wait = 0
     },
     temp = {
-        justHit = nil
+        justHit = nil,
+        longNote = false
     }
 }
 ```
