@@ -37,7 +37,7 @@ playerData is an array of 1-4 tables that look like this:
         bleh = 0
     },
     overall = {
-        combo = 0, --need to code in
+        combo = 0,
         hit = 0,
         longs = 0,
         miss = 0,
@@ -53,6 +53,9 @@ playerData is an array of 1-4 tables that look like this:
         actual = 0,
         displayed = 0,
         wait = 0
+    },
+    temp = {
+        justHit = nil
     }
 }
 ```
