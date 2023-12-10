@@ -5,11 +5,16 @@ In `MOD/data/ratings.json`, you can see how the scoring is indexed, like how man
 # Broadcasts
 ### onRatingSet(table:playerData)
 Triggers after the script is ready for use.
-* `playerData`: idk
-### onSolariaCalaculated(playerID, oldTable, playerData)
+* `playerData`: The table that will be storing all of the rating values.
+### onSolariaCalaculated(int:playerID, table:oldTable, table:playerData)
 Triggers after a calculation.
-### offerRatings(table:playerData)
+* `playerID`: Which player had received the change.
+* `oldTable`: The table before the calculation.
+* `playerData`: The table after the calculation.
+### offerRatings(table:playerData, double:elapsed)
 Provides the `playerData` file on every `onUpdate()`.
+* `playerData`: Explained below
+* `elasped`: taken from `onUpdate(elapsed)`.
 # Dockers
 ### newAddScore(int:value)
 Gives every player `value` points.
