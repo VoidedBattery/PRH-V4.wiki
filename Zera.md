@@ -13,7 +13,7 @@ A "class" is a way to allow objects to behave much more simply. You can program 
 Now you have a `Zera` class in your script! It can only come with functions, but they can do a lot. Better yet, you can access this power in ONE LINE!
 
 The `Zera` class only has a few functions. Fortunately enough, since they are accessed locally, they rarely interact with other scripts. This results in the removal of _broadcasters_ and _dockers_ here. Blegh.
-#Zera's Object
+# Zera's Object
 An individual class can create objects that can behave in cool ways.
   
 Unfortunately, `Zera` has no object to create. If it did, you can create one with `local variable = Zera.new()` with its attached fields, if any.
