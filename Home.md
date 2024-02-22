@@ -8,18 +8,16 @@ Scripts that are loaded on specific songs. Learn how to make them here.
 # Editors
 Coming soon!
 # Tutorials
+Coming soon!
 ## GEN I - Basic Hairdrying Tutorials
 ### I - Songswaps
 When you "hairdry" a mod, you take its fundamental songs and swap it with other songs that sound similar. Learn how to do so here.
 ## GEN II - Tinkering and playing around
-## GEN III - Advanced Revamping and Scripting
-### Ia - Script "modules"
-Have you loaded multiple scripts that do the same thing? Do you need to make a quick change? Stop wasting time changing repetitively with this method.
-## GEN IV - Polishing
-### Name changing
-Can't spell? Can't memorize the number 100546b? Here's how you change the right files to sound more original.
-### Imagination
-Does something feel empty? Try adding special effects in this guide.
+Modify _more_ than just the songs in order to make the lifted songs fit into the mod better.
+## GEN III - Scripting
+Bring life to anything new you come up with. The potential is endless with enough of Psych Engine's advanced API.
+## GEN IV - Metaprogramming
+Create shortcuts and eliminate various repetition within code. Create new "modules" that will revolutionize your scripting experience.
 # FAQ / Qs you may have
 ### These songs are unoriginal
 I know
