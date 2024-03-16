@@ -27,3 +27,11 @@
 * `fakeScroll`: Replacement for `camGame.scroll`. It follows `fakeTarget` instead of `camFollow`, but it doesn't really matter if `singleTarget` is true.
 * `ramCam` `+e`: Current exponent used on the camera. The X value is an "imitator base" for `cam-multi` events. They actually use the Y value.
 * `ramHud` `+e`: Same thing with the HUD. The X and Y values are treated the same, but only Y will bop off of X's values.
+# Main Zera Script
+## Hud Ordering
+### `hudOrder`...
+* ...`1`: Right at the back of the UI.
+* ...`2`: In front of the arrows and the notes.
+* ...`3`: Right behind the main UI, like the healthbar.
+* ...`4`: Right in front of the main UI.
+* ...`5`: Right in front of it all (order is set to 2 ^ 20 - 1).
