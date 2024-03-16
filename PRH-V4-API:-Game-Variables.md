@@ -17,6 +17,7 @@
 * `dadZ`: Same thing with the opponent.
 * `bfMoveness`: How much the camera changes away from the "origin" in pixels.
 * `dadMoveness`: Same as above, but is different if the camera varies in size.
+* `camTarget`: Multiplication factor for `bfZ`, `gfZ`, etc...
 * `hudTarget`: Like `bfZ`, `gfZ`, and `dadZ`, but with the HUD.
 ## Point values (has `.x` + `.y`)
 `+HC` indicates that the point's...
