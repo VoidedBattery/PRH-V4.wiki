@@ -7,6 +7,7 @@
 * `singleTarget`: If the script uses the "classic" camera movement rather than a ["stacked" movement.](https://www.desmos.com/calculator/6mndftxhtm)
 * `bfCamMove`: Remember when the camera jiggles with the notes? Activate them here.
 * `dadCamMove`: Same as above.
+* `fixCam`: If the camera is stuck on `fixCamPoint`.
 ## Numbers
 * `camBop`: How much more times the camera zooms in on a natural bop. (Default is 1.03x)
 * `hudBop`: Same thing with the HUD. (Default is 1.07x)
@@ -28,6 +29,7 @@
 * `fakeScroll`: Replacement for `camGame.scroll`. It follows `fakeTarget` instead of `camFollow`, but it doesn't really matter if `singleTarget` is true.
 * `ramCam` `+e`: Current exponent used on the camera. The X value is an "imitator base" for `cam-multi` events. They actually use the Y value.
 * `ramHud` `+e`: Same thing with the HUD. The X and Y values are treated the same, but only Y will bop off of X's values.
+* `fixCamPoint`: If the camera was fixed on a point, it would go here.
 # Main Zera Script
 ## Hud Ordering
 ### `hudOrder`...
